@@ -2,9 +2,9 @@
 
 /* ---- Contact details: edit once here and the whole site updates ---- */
 const CONTACT = {
-  phoneDisplay: "0000 000 0000",
-  phoneLink: "+440000000000",
-  email: "info@example.com"
+  phoneDisplay: "07999 430 390",
+  phoneLink: "07999430390",
+  email: "mofadrylininyservices@yahoo.com"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
